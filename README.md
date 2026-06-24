@@ -1,6 +1,6 @@
 # Frontend Mentor - Multi-step form solution
 
-![Design preview for the Multi-step form coding challenge](./preview.jpg)
+![Design preview for the Multi-step form coding challenge](preview.jpg)
 
 Esta é uma solução para o [desafio do Multi-step form no Frontend Mentor](https://www.frontendmentor.io/challenges/multistep-form-YVAnS6wYy). Os desafios do Frontend Mentor ajudam você a melhorar suas habilidades de codificação construindo projetos realistas.
 
