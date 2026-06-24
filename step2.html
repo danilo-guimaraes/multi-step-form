@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="./script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Frontend Mentor | Multi-step form - Step 2</title>
+</head>
+
+<body class="min-h-dvh bg-blue-50 flex items-center justify-center p-4 w-full">
+
+    <div
+        class="bg-white p-4 md:p-6 rounded-xl shadow-md w-full max-w-sm md:max-w-4xl flex flex-col md:flex-row gap-6 md:gap-8">
+
+        <aside
+            class="w-full md:w-64 md:bg-[url('./assets/images/bg-sidebar-desktop.svg')] bg-[url('./assets/images/bg-sidebar-mobile.svg')] bg-cover bg-no-repeat bg-bottom rounded-lg p-6 md:p-8 shrink-0">
+            <ul class="flex justify-center md:flex-col gap-4 md:gap-6">
+                <li class="flex items-center gap-3">
+                    <button type="button"
+                        class="border text-white text-xs px-3 py-2 rounded-full cursor-pointer">1</button>
+                    <div class="hidden md:flex flex-col">
+                        <span class="text-xs font-semibold text-white">Step 1</span>
+                        <span class="text-sm font-bold text-white">Your info</span>
+                    </div>
+                </li>
+                <li class="flex items-center gap-3">
+                    <button type="button"
+                        class="bg-blue-200 text-blue-950 font-bold text-xs px-3 py-2 rounded-full cursor-pointer">2</button>
+                    <div class="hidden md:flex flex-col">
+                        <span class="text-xs font-semibold text-white">Step 2</span>
+                        <span class="text-sm font-bold text-white">Select plan</span>
+                    </div>
+                </li>
+                <li class="flex items-center gap-3">
+                    <button type="button"
+                        class="border text-white text-xs px-3 py-2 rounded-full cursor-pointer">3</button>
+                    <div class="hidden md:flex flex-col">
+                        <span class="text-xs font-semibold text-white">Step 3</span>
+                        <span class="text-sm font-bold text-white">Add-ons</span>
+                    </div>
+                </li>
+                <li class="flex items-center gap-3">
+                    <button type="button"
+                        class="border text-white text-xs px-3 py-2 rounded-full cursor-pointer">4</button>
+                    <div class="hidden md:flex flex-col">
+                        <span class="text-xs font-semibold text-white">Step 4</span>
+                        <span class="text-sm font-bold text-white">Summary</span>
+                    </div>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="flex flex-col justify-between w-full">
+            <section class="flex flex-col gap-6 w-full">
+                <div class="flex flex-col gap-2">
+                    <h1 class="text-2xl md:text-3xl font-extrabold text-blue-950">Select your plan</h1>
+                    <p class="text-gray-500 text-sm md:text-base">You have the option of monthly or yearly billing.</p>
+                </div>
+
+                <article id="escolha-mensal" class="grid grid-cols-1 md:grid-cols-3 gap-4 w-full">
+                    <div id="cx1" onclick="selecionarPlano(this)"
+                        class="border border-blue-950 rounded-lg p-4 cursor-pointer flex md:flex-col md:justify-between items-center md:items-start gap-4 md:h-40 transition-all w-full">
+                        <img src="./assets/images/icon-arcade.svg" alt="Arcade">
+                        <div>
+                            <h2 class="font-bold text-blue-950">Arcade</h2>
+                            <p class="text-gray-400 text-sm">$9/mo</p>
+                        </div>
+                    </div>
+                    <div id="cx2" onclick="selecionarPlano(this)"
+                        class="border border-gray-200 rounded-lg p-4 cursor-pointer flex md:flex-col md:justify-between items-center md:items-start gap-4 md:h-40 transition-all w-full">
+                        <img src="./assets/images/icon-advanced.svg" alt="Advanced">
+                        <div>
+                            <h2 class="font-bold text-blue-950">Advanced</h2>
+                            <p class="text-gray-400 text-sm">$12/mo</p>
+                        </div>
+                    </div>
+                    <div id="cx3" onclick="selecionarPlano(this)"
+                        class="border border-gray-200 rounded-lg p-4 cursor-pointer flex md:flex-col md:justify-between items-center md:items-start gap-4 md:h-40 transition-all w-full">
+                        <img src="./assets/images/icon-pro.svg" alt="Pro">
+                        <div>
+                            <h2 class="font-bold text-blue-950">Pro</h2>
+                            <p class="text-gray-400 text-sm">$15/mo</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="escolha-anual" class="hidden grid-cols-1 md:grid-cols-3 gap-4 w-full">
+                    <div id="cx1-y" onclick="selecionarPlanoY(this)"
+                        class="border border-blue-950 rounded-lg p-4 cursor-pointer flex md:flex-col md:justify-between items-center md:items-start gap-4 md:h-44 transition-all w-full">
+                        <img src="./assets/images/icon-arcade.svg" alt="Arcade">
+                        <div>
+                            <h2 class="font-bold text-blue-950">Arcade</h2>
+                            <p class="text-gray-400 text-sm">$90/yr</p>
+                            <p class="text-xs text-blue-950 font-bold pt-1">2 months free</p>
+                        </div>
+                    </div>
+                    <div id="cx2-y" onclick="selecionarPlanoY(this)"
+                        class="border border-gray-200 rounded-lg p-4 cursor-pointer flex md:flex-col md:justify-between items-center md:items-start gap-4 md:h-44 transition-all w-full">
+                        <img src="./assets/images/icon-advanced.svg" alt="Advanced">
+                        <div>
+                            <h2 class="font-bold text-blue-950">Advanced</h2>
+                            <p class="text-gray-400 text-sm">$120/yr</p>
+                            <p class="text-xs text-blue-950 font-bold pt-1">2 months free</p>
+                        </div>
+                    </div>
+                    <div id="cx3-y" onclick="selecionarPlanoY(this)"
+                        class="border border-gray-200 rounded-lg p-4 cursor-pointer flex md:flex-col md:justify-between items-center md:items-start gap-4 md:h-44 transition-all w-full">
+                        <img src="./assets/images/icon-pro.svg" alt="Pro">
+                        <div>
+                            <h2 class="font-bold text-blue-950">Pro</h2>
+                            <p class="text-gray-400 text-sm">$150/yr</p>
+                            <p class="text-xs text-blue-950 font-bold pt-1">2 months free</p>
+                        </div>
+                    </div>
+                </article>
+
+                <div
+                    class="flex items-center justify-center space-x-3 bg-blue-50 py-3 rounded-lg font-sans select-none w-full">
+                    <span id="txt-mensal" class="text-blue-600 font-extrabold text-sm transition-all">Monthly</span>
+                    <label class="relative inline-flex items-center cursor-pointer">
+                        <input type="checkbox" id="billing-toggle" class="sr-only peer"
+                            onchange="atualizarPlano(this.checked)">
+                        <div
+                            class="w-11 h-6 bg-[#02295a] peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-blue-600">
+                        </div>
+                    </label>
+                    <span id="txt-anual" class="text-gray-400 font-normal text-sm transition-all">Yearly</span>
+                </div>
+            </section>
+
+            <div class="flex items-center justify-between mt-8 md:mt-14 w-full bg-white max-md:pt-4">
+                <a href="index.html"
+                    class="text-gray-400 font-bold hover:text-blue-950 transition-all text-sm md:text-base">Go Back</a>
+
+                <div id="next-mensal">
+                    <a href="step3.html"
+                        class="bg-[#02295a] text-white py-2 px-6 hover:bg-[#02234d] rounded-md text-sm md:text-base transition-all inline-block">Next
+                        Step</a>
+                </div>
+                <div id="next-years" class="hidden">
+                    <a href="step3-years.html"
+                        class="bg-[#02295a] text-white py-2 px-6 hover:bg-[#02234d] rounded-md text-sm md:text-base transition-all inline-block">Next
+                        Step</a>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
